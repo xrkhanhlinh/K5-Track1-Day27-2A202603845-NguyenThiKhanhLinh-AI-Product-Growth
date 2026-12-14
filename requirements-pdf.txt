@@ -1,0 +1,3 @@
+# Chỉ dùng cho bản PDF tùy chọn; các script kiểm bài không cần cài thêm.
+reportlab==5.1.3
+pypdfium2==5.15.2

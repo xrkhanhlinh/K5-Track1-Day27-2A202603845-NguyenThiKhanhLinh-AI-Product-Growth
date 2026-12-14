@@ -96,24 +96,60 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Nguyễn Thị Khánh Linh
+- Mã học viên: 2A202603845
+- Lớp: K5 · Track 1
+- Bài đã chọn: A · Keeply — app AI ghi biên bản họp cho cá nhân (B2C)
 
-| Trạm | Ở đâu |
+Lớp suy từ tên repo; cần đối chiếu mã lớp trên LMS nếu lớp có tên chi tiết khác.
+
+| Trạm | Bài làm |
 |---|---|
-| 1 · Mô hình | [`ngay-27/1-model.md`](ngay-27/1-model.md) |
-| 2 · Chỉ số và thẻ đèn | [`ngay-27/2-metrics.csv`](ngay-27/2-metrics.csv) |
-| 3 · Ngưỡng | [`ngay-27/3-thresholds.md`](ngay-27/3-thresholds.md) |
-| 4 · Luật xử lý | [`ngay-27/4-rules.md`](ngay-27/4-rules.md) |
-| 5 · Cổng và dashboard | [`ngay-27/5-dashboard.md`](ngay-27/5-dashboard.md) |
-| AI log | [`ngay-27/AI_SUPPORT_LOG.md`](ngay-27/AI_SUPPORT_LOG.md) |
+| 1 · Mô hình | [1-model.md](ngay-27/1-model.md) |
+| 2 · Bảy chỉ số | [2-metrics.csv](ngay-27/2-metrics.csv) |
+| 3 · Ngưỡng đã khóa | [3-thresholds.md](ngay-27/3-thresholds.md) |
+| 4 · Năm luật, bốn luật ngừng | [4-rules.md](ngay-27/4-rules.md) |
+| 5 · Dashboard và cổng 90 ngày | [5-dashboard.md](ngay-27/5-dashboard.md) |
+| Nhật ký AI | [AI_SUPPORT_LOG.md](ngay-27/AI_SUPPORT_LOG.md) |
+| Kiểm chứng nguồn và giả định | [DOI_CHIEU.md](ngay-27/evidence/DOI_CHIEU.md) |
+| Bản xem một trang A3 ngang | [Dashboard PDF](output/pdf/keeply-operating-dashboard.pdf) |
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
+- Đèn bật trước: L1 · giữ chân tuần 1 bằng việc thật, hiện XÁM vì chưa xác nhận event xuất; proxy W1 của đợt mới nhất là 49%, thuộc vùng vàng 28–<50%, giảm 9 điểm phần trăm so với đợt 1.
+- Luật chạy đầu tiên: Luật 2 là ứng viên ưu tiên xác minh do chi phí kế hoạch nhóm nặng 85.000đ vượt trần 29.000đ/người/tháng, nhưng chưa luật nào đủ dữ liệu kích hoạt; không coi số kế hoạch là log tháng đầu.
+- Tôi sẽ KHÔNG: Không đổ thêm quảng cáo hay bán lời hứa AI không giới hạn ở giá 99.000đ để che giữ chân suy giảm và nhóm nặng chỉ còn 14.000đ lãi đóng góp/tháng theo Khối 1.
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+## 3. Kết quả và cách đọc
+
+Bài theo bản chuẩn 120 phút: bảy chỉ số (2 báo sớm, 3 vận hành, 2 kết quả), bốn ngưỡng TỰ TÍNH, năm luật có vế cấm, bốn luật ngừng, guardrail và ba cổng ngày 30/60/90.
+
+Ngưỡng và luật được lưu tại commit `9059ee6` trước khi mở Khối 2; dashboard ở commit sau. Push commit ngưỡng đã bị kiểm duyệt tự động chặn do cần xác nhận công khai dữ liệu lên GitHub; không khẳng định đã hoàn thành bước push trước khi đọc.
+
+Dữ liệu đề cho proxy W1 giảm 58% → 55% → 49%, chưa có chi phí AI thực kỳ hay churn. Giữ ô XÁM khi thiếu cơ sở. G2 xanh chỉ là kịch bản trực tiếp Khối 1: 420.000/(99.000−28.000) ≈ 5,915493 tháng; không chứng minh kinh tế đầy đủ đã đạt.
+
+Deck Day 27 chưa được cung cấp; nguồn benchmark ngoài deck và giới hạn đã ghi trong bài. Toàn bộ bản soạn do AI hỗ trợ theo yêu cầu, khai trong AI log; không ghi nhận giả rằng người học đã tự đo, phỏng vấn hay kiểm tay.
+
+## 4. Tự kiểm và nộp
+
+```powershell
+$env:PYTHONUTF8 = "1"
+py check_setup.py
+py scripts/tom_tat.py
+py scripts/kiem_nop_bai.py
+```
+
+Script kiểm hình thức không chấm độ đúng của lập luận. Bằng chứng cổng tương lai là kế hoạch cần thu, không phải kết quả đã làm.
+
+Kết quả kiểm ngày 14/12/2026: môi trường sẵn sàng; bài nộp 0 lỗi, 0 cảnh báo; PDF đã được render kiểm tra bố cục và xác nhận đúng một trang. Bản PDF lấy nội dung từ Markdown, không thay thế sáu file bắt buộc.
+
+Xuất lại PDF trên Windows (tùy chọn, không cần cho script kiểm bài):
+
+```powershell
+py -m pip install --target tmp/pdf-deps -r requirements-pdf.txt
+py scripts/xuat_dashboard_pdf.py
+```
+
+Thư viện tùy chọn nằm trong `tmp/` được bỏ qua bởi Git. Script PDF dùng font Arial có sẵn trên Windows; bài Markdown/CSV và các script kiểm nộp vẫn chỉ cần thư viện chuẩn Python.
+
+Nộp link repo Public vào Lab Submission ngày 27 trên LMS trước 23:59 cùng ngày học. Chỉ đẩy bản đã rà soát sau khi được cho phép công khai. Không đưa dữ liệu khách thật vào repo.
