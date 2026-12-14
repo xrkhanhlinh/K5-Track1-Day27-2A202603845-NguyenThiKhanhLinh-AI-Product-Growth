@@ -15,7 +15,7 @@ L1: signup đã đủ 14 ngày, có việc thật trong [ngày 7, ngày 14), chi
 | id | Chỉ số | Xanh | Vàng | Đỏ | Nguồn | Lý do (một câu) |
 |---|---|---|---|---|---|---|
 | L1 | Giữ chân tuần 1 bằng việc thật | ≥ 50% | ≥ 28% và < 50% | < 28% | NGÀNH: Mixpanel 2024 Benchmarks trang 23; kiểm tra 14/12/2026; nguồn ở cuối file | Chọn neo lịch sử 50% cho xanh và 28% cho đỏ; đây là chính sách dựa trên tham chiếu đa ngành, không phải chuẩn riêng của Keeply. |
-| L2 | Kích hoạt trong bảy ngày đầu | chưa có mốc | chưa có mốc | chưa có mốc | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 28/12/2026 | Không lấy benchmark quay lại hoặc trial-to-paid gán cho xuất biên bản đầu tiên. |
+| L2 | Kích hoạt trong bảy ngày đầu | chưa có mốc | chưa có mốc | chưa có mốc | TỰ ĐO: chưa có mốc, đo 2 chu kỳ từ 14/12/2026, dự kiến có mốc ngày 04/01/2027 | Không lấy benchmark quay lại hoặc trial-to-paid gán cho xuất biên bản đầu tiên. |
 | O1 | Chi phí AI/người trả tiền/tháng | ≤ 28.000đ | > 28.000đ và ≤ 29.000đ | > 29.000đ | TỰ TÍNH: xem phép tính O1; giá và CAC từ Khối 1 | Trần 29.000đ bảo vệ mục tiêu hoàn vốn sáu tháng, còn 28.000đ là kế hoạch của đề. |
 | O2 | Chi phí AI nhóm 10% dùng nặng/tháng | ≤ 28.000đ | > 28.000đ và ≤ 29.000đ | > 29.000đ | TỰ TÍNH: xem phép tính O2; chính sách không bù chéo nhóm khách mua cùng CAC | Mỗi nhóm người trả tiền phải có đường hoàn vốn sáu tháng, không dùng nhóm nhẹ che chi phí nhóm nặng. |
 | O3 | Chuyển miễn phí sang trả tiền D35 | chưa có mốc | chưa có mốc | chưa có mốc | TỰ ĐO: chưa có mốc, đo 2 chu kỳ cohort tuần từ 14/12/2026, dự kiến có mốc ngày 01/02/2027 | Hai cohort tuần phải đủ 35 ngày; không chia số mua tháng này cho signup tháng này. |
@@ -65,4 +65,6 @@ Dùng phân số chính xác tại biên G1/G2, không so với số làm tròn.
 
 ## Kế hoạch đo TỰ ĐO
 
-L2: hai cohort signup tuần, user_id giả danh và thời điểm xuất đầu tiên; dự kiến đủ ngày 28/12/2026. O3: signup 14–20/12 và 21–27/12, theo dõi từng user đủ 35 ngày; hai cohort chín ngày 01/02/2027. PM công bố baseline, cỡ mẫu, phân rã theo kênh trước khi đặt ngưỡng cho kỳ sau. Chưa có baseline thì XÁM dù có thể tính một giá trị hiện tại.
+L2: hai cohort signup tuần 14–20/12 và 21–27/12, user_id giả danh và thời điểm xuất đầu tiên; dữ liệu đầy đủ sau khi người cuối cohort đủ bảy ngày, dự kiến 04/01/2027. O3: cùng hai cohort, theo dõi từng user đủ 35 ngày; hai cohort chín ngày 01/02/2027. PM công bố baseline, cỡ mẫu, phân rã theo kênh trước khi đặt ngưỡng cho kỳ sau. Chưa có baseline thì XÁM dù có thể tính một giá trị hiện tại.
+
+Đính chính khi rà SUBMISSION: mốc 28/12/2026 trong bản commit đầu chỉ đủ cho kiểm tra tracking, chưa đủ hai cohort tuần hoàn chỉnh của L2. Sửa lịch thành 04/01/2027; các mức Xanh/Vàng/Đỏ, giả định kinh tế và kết quả tô màu giữ nguyên. Với L1, hai cohort này đủ 14 ngày từ 11/01/2027. Chi tiết lịch và mẫu thu dữ liệu: [kế hoạch bổ sung](evidence/KE_HOACH_BO_SUNG.md).

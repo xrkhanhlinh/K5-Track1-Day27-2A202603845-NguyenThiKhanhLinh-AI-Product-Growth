@@ -10,7 +10,7 @@
 | Tầng | id | Chỉ số | Hiện | Xanh / Vàng / Đỏ | Nguồn | Báo trước cho | Màu |
 |---|---|---|---|---|---|---|---|
 | BÁO SỚM | L1 | Giữ chân W1 | Khối 2: 58% → 55% → 49%; proxy 49% là vùng vàng, nhưng thiếu xác nhận event xuất và cỡ cohort | ≥50% / 28–<50% / <28% | NGÀNH: Mixpanel; đối chiếu Khối 2 | G1 · 3–4 tuần | XÁM |
-| BÁO SỚM | L2 | Kích hoạt D7 | Chưa có D7; 4.080/12.000=34% là ghi xong ngày đầu, không phải D7 xuất biên bản | chưa có mốc / chưa có mốc / chưa có mốc | TỰ ĐO · mốc 28/12/2026 | L1 · 1–2 tuần | XÁM |
+| BÁO SỚM | L2 | Kích hoạt D7 | Chưa có D7; 4.080/12.000=34% là ghi xong ngày đầu, không phải D7 xuất biên bản | chưa có mốc / chưa có mốc / chưa có mốc | TỰ ĐO · mốc 04/01/2027 | L1 · 1–2 tuần | XÁM |
 | VẬN HÀNH | O1 | AI/người trả tiền | Thiếu chi phí thực tháng đầu; kế hoạch Khối 1 là 28.000đ | ≤28.000 / >28.000–29.000 / >29.000đ | TỰ TÍNH O1; Khối 1 | G2 · 1–4 tuần | XÁM |
 | VẬN HÀNH | O2 | AI nhóm nặng | Thiếu log tháng đầu; kế hoạch Khối 1 là 85.000đ, vượt trần 29.000đ | ≤28.000 / >28.000–29.000 / >29.000đ | TỰ TÍNH O2; Khối 1 | O1/G2 · 1–4 tuần | XÁM |
 | VẬN HÀNH | O3 | Miễn phí → trả tiền D35 | Đề cho 5,1% dùng thử → trả tiền; thiếu cửa sổ, cohort và mẫu số D35 | chưa có mốc / chưa có mốc / chưa có mốc | TỰ ĐO · mốc 01/02/2027 | G2 · 4–8 tuần | XÁM |
@@ -45,12 +45,12 @@ Ngày 0 giả định là 14/12/2026; bằng chứng dưới đây là đầu ra
 
 | Chỉ số | Cần gì để đo | Khi nào có số |
 |---|---|---|
-| L1 | Xác nhận “còn ghi” có khớp event xuất đã khóa; số signup/tử số từng cohort; không đổi định nghĩa sau khi thấy số | 28/12/2026 · kế hoạch, chưa có số |
-| L2 | Timestamp signup và xuất đầu tiên D7; baseline hai cohort | 28/12/2026 · kế hoạch |
+| L1 | Xác nhận “còn ghi” có khớp event xuất đã khóa; số signup/tử số từng cohort; không đổi định nghĩa sau khi thấy số | 28/12/2026 · kiểm mapping; 11/01/2027 · hai cohort mới đầy đủ |
+| L2 | Timestamp signup và xuất đầu tiên D7; baseline hai cohort | 04/01/2027 · hai cohort đầy đủ |
 | O1 | Chi phí gồm retry theo user và số ngày thuê bao cho hai tuần | 28/12/2026 · dự báo tuần; 13/01/2027 · kỳ 30 ngày |
 | O2 | Chi phí/phút theo user, nhóm top 10%, đủ kỳ và số thành viên | 13/01/2027 · kế hoạch |
 | O3 | Hai cohort miễn phí đủ 35 ngày, thanh toán không hoàn tiền | 01/02/2027 · kế hoạch |
 | G1 | Thuê bao đầu/cuối kỳ, grace period, hai kỳ liên tiếp | 13/01 và 12/02/2027 · kế hoạch |
 | G2 đầy đủ | CAC theo kênh, phí cổng, hỗ trợ và trợ cấp miễn phí theo cohort | 13/01/2027 · bản phân bổ đầu; chưa thể khẳng định LTV từ một tháng |
 
-Chi tiết định nghĩa/ngưỡng/luật: [CSV](2-metrics.csv) · [ngưỡng đã khóa](3-thresholds.md) · [luật đầy đủ](4-rules.md). Phân tích và giới hạn: [đối chiếu dữ liệu](evidence/DOI_CHIEU.md).
+Chi tiết: [CSV](2-metrics.csv) · [ngưỡng](3-thresholds.md) · [luật](4-rules.md) · [đối chiếu số](evidence/DOI_CHIEU.md) · [kế hoạch thu số](evidence/KE_HOACH_BO_SUNG.md) · [kiểm SUBMISSION](evidence/KIEM_TRA_SUBMISSION.md).

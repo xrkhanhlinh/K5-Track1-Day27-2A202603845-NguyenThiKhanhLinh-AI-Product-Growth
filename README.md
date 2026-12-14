@@ -112,6 +112,8 @@ Lớp suy từ tên repo; cần đối chiếu mã lớp trên LMS nếu lớp c
 | 5 · Dashboard và cổng 90 ngày | [5-dashboard.md](ngay-27/5-dashboard.md) |
 | Nhật ký AI | [AI_SUPPORT_LOG.md](ngay-27/AI_SUPPORT_LOG.md) |
 | Kiểm chứng nguồn và giả định | [DOI_CHIEU.md](ngay-27/evidence/DOI_CHIEU.md) |
+| Đối chiếu từng yêu cầu nộp | [KIEM_TRA_SUBMISSION.md](ngay-27/evidence/KIEM_TRA_SUBMISSION.md) |
+| Kế hoạch và mẫu thu số còn thiếu | [KE_HOACH_BO_SUNG.md](ngay-27/evidence/KE_HOACH_BO_SUNG.md) |
 | Bản xem một trang A3 ngang | [Dashboard PDF](output/pdf/keeply-operating-dashboard.pdf) |
 
 ## 2. Trả lời sếp (3 dòng)
@@ -130,6 +132,8 @@ Dữ liệu đề cho proxy W1 giảm 58% → 55% → 49%, chưa có chi phí AI
 
 Deck Day 27 chưa được cung cấp; nguồn benchmark ngoài deck và giới hạn đã ghi trong bài. Toàn bộ bản soạn do AI hỗ trợ theo yêu cầu, khai trong AI log; không ghi nhận giả rằng người học đã tự đo, phỏng vấn hay kiểm tay.
 
+Đã bổ sung danh mục B2C để rà ARPU, MRR, tần suất dùng, hoàn tiền và chất lượng; không tự nhận là danh mục trong deck. Hai cohort mới L2 đủ tuổi ngày 04/01/2027 và L1 ngày 11/01/2027; mốc 28/12 chỉ để kiểm tracking/mapping. Đính chính lịch thu số không thay các mức màu đã khóa.
+
 ## 4. Tự kiểm và nộp
 
 ```powershell
@@ -143,6 +147,8 @@ Script kiểm hình thức không chấm độ đúng của lập luận. Bằng
 
 Kết quả kiểm ngày 14/12/2026: môi trường sẵn sàng; bài nộp 0 lỗi, 0 cảnh báo; PDF đã được render kiểm tra bố cục và xác nhận đúng một trang. Bản PDF lấy nội dung từ Markdown, không thay thế sáu file bắt buộc.
 
+Xem [bản ghi kiểm cuối](ngay-27/evidence/KET_QUA_KIEM_TRA.txt). Đã xác minh không đăng nhập qua GitHub API: repo Public và nhánh mặc định main. Cây file repo đề không có deck/slide đính kèm; phần đối chiếu deck vẫn chờ tài liệu từ LMS/TA.
+
 Xuất lại PDF trên Windows (tùy chọn, không cần cho script kiểm bài):
 
 ```powershell
@@ -152,4 +158,4 @@ py scripts/xuat_dashboard_pdf.py
 
 Thư viện tùy chọn nằm trong `tmp/` được bỏ qua bởi Git. Script PDF dùng font Arial có sẵn trên Windows; bài Markdown/CSV và các script kiểm nộp vẫn chỉ cần thư viện chuẩn Python.
 
-Nộp link repo Public vào Lab Submission ngày 27 trên LMS trước 23:59 cùng ngày học. Chỉ đẩy bản đã rà soát sau khi được cho phép công khai. Không đưa dữ liệu khách thật vào repo.
+Người dùng đã yêu cầu rõ bổ sung, đối chiếu SUBMISSION và push lên main. Repo nộp: https://github.com/xrkhanhlinh/K5-Track1-Day27-2A202603845-NguyenThiKhanhLinh-AI-Product-Growth . Push GitHub không tự nộp LMS: cần dán link repo vào Lab Submission ngày 27 trước 23:59 cùng ngày học. Không đưa dữ liệu khách thật vào repo.

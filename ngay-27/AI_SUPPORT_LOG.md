@@ -23,9 +23,14 @@ Ngày thực hiện: 14/12/2026. Công cụ: Codex và công cụ duyệt web. N
 | Cổng và bằng chứng | AI đặt lịch giả định từ 14/12/2026 | Python kiểm ngày +30/+60/+90; không dựng log, phỏng vấn hay kiểm chất lượng giả; cổng 30 là học, mỗi cổng một chỉ số. |
 | Kiểm cuối | AI chạy script repo và kiểm số độc lập | Kết quả ghi trong README; script chỉ kiểm hình thức, không xác nhận người dùng đã hiểu hay coach sẽ cho điểm. |
 | Xuất bản PDF một trang | AI dùng kỹ năng PDF, reportlab và pypdfium2 | Xuất từ Markdown, render và xem toàn trang; đúng một trang A3 ngang, giữ sáu ô XÁM và cảnh báo G2 là kịch bản; không tạo thêm số quan sát. |
+| Bổ sung theo yêu cầu sau cùng | Người dùng yêu cầu bổ sung, đối chiếu SUBMISSION rồi push main; AI thực hiện | Thêm bảng kiểm yêu cầu, danh mục B2C, hợp đồng dữ liệu và bảy mẫu CSV chỉ có tiêu đề; không coi đây là số đã đo hoặc deck đã đối chiếu. |
+| Đính chính lịch thu số | AI phát hiện khi rà độ tuổi cohort | Hai cohort 14–20/12 và 21–27/12 cần tới 04/01 để đủ D7, 11/01 để đủ D14; sửa các lịch liên quan, giữ nguyên định nghĩa, mức xanh/vàng/đỏ và màu tháng đầu. |
+| Xác minh đích công khai và nhánh | AI đọc GitHub API không đăng nhập và fetch origin/main | API trả private=false, default_branch=main; repo đề có 26 mục trong cây file, không có deck/slide đính kèm; bản remote không có thay đổi mới so với gốc. |
 
 ## Giới hạn trung thực
 
 Deck Day 27 chưa có trong repo, nên chưa đối chiếu đủ bộ chỉ số trong slide. Dữ liệu Khối 2 không đủ xác nhận nhiều thẻ đèn và điều kiện luật; các ô XÁM là có chủ đích. Chính sách nhóm nặng tự hoàn vốn và mức xanh LTV/CAC 3,5 là giả định AI đề xuất, chưa có xác nhận riêng của người dùng.
 
 Ngưỡng đã khóa không được chỉnh theo số tháng đầu. Đọc số sau commit cục bộ nhưng trước push là sai khác với quy trình lý tưởng do kiểm duyệt chặn; ghi nhận rõ thay vì che giấu hay dựng lịch sử.
+
+Ở lượt sau, người dùng đã cho phép rõ push main. Việc push hiện tại chỉ đưa lịch sử có thật lên remote, không biến lần đọc Khối 2 trước push thành đã đúng quy trình. Đính chính ngày baseline không sửa các khoảng màu trong bảng ngưỡng.

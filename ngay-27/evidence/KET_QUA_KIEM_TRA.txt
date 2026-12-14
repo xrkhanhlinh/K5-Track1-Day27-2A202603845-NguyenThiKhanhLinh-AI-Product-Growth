@@ -1,0 +1,111 @@
+KIEM TRA SUBMISSION - KEEPLY - 14/12/2026
+Chi kiem hinh thuc va cac doi chieu liet ke; khong phai diem cua coach.
+
+LENH: py check_setup.py
+EXIT: 0
+Sẵn sàng
+
+
+LENH: py scripts/tom_tat.py
+EXIT: 0
+Tóm tắt dashboard · K5-Track1-Day27-2A202603845-NguyenThiKhanhLinh-AI-Product-Growth/ngay-27
+
+TRẠM 1 · Mô hình
+  Loại: B2C
+  Câu chốt: Keeply là B2C vì cá nhân tự trả tiền, trực tiếp dùng biên bản họp và tương tác với Keeply qua app, không qua …
+
+TRẠM 2–3 · Chỉ số, ngưỡng, màu
+  BÁO SỚM
+    L1    Giữ chân tuần 1 bằng việc thật           hiện Khối 2: 58% → 55%… XÁM   nguồn NGÀNH
+          báo trước cho: G1 · trễ 3–4 tuần
+    L2    Kích hoạt trong bảy ngày đầu             hiện Chưa có D7; 4.080… XÁM   nguồn TỰ ĐO
+          báo trước cho: L1 · trễ 1–2 tuần; G1 · trễ 3–5 tuần
+  VẬN HÀNH
+    O1    Chi phí AI/người trả tiền/tháng          hiện Thiếu chi phí thự… XÁM   nguồn TỰ TÍNH
+          báo trước cho: G2 · trễ 1–4 tuần
+    O2    Chi phí AI nhóm 10% dùng nặng/tháng      hiện Thiếu log tháng đ… XÁM   nguồn TỰ TÍNH
+          báo trước cho: O1 · trễ 1 tuần; G2 · trễ 1–4 tuần
+    O3    Chuyển miễn phí sang trả tiền D35        hiện Đề cho 5,1% dùng … XÁM   nguồn TỰ ĐO
+          báo trước cho: G2 · trễ 4–8 tuần qua CAC người mua
+  KẾT QUẢ
+    G1    Churn thuê bao tháng                     hiện Thiếu thuê bao tr… XÁM   nguồn TỰ TÍNH
+          báo trước cho: —
+    G2    Hoàn vốn CAC trực tiếp                   hiện Kịch bản Khối 1: … XANH  nguồn TỰ TÍNH
+          báo trước cho: —
+  Chỉ số chi phí AI: O1, O2
+
+TRẠM 4 · Luật
+  ⏹ Luật 1: NẾU L1 < 28%.
+      THÌ Đóng băng phần tăng ngân sách quảng cáo trong bảy ngày; PM chọn mười …
+      KHÔNG THÌ Không đổ thêm quảng cáo hoặc tặng thêm lượt AI để che việc ngườ…
+  ⏹ Luật 2: NẾU O2 > 29.000đ/người/tháng.
+      THÌ Dừng cấp thêm lượt AI khuyến mại cho nhóm dùng nặng; Kỹ sư AI bật cản…
+      KHÔNG THÌ Không tiếp tục bán lời hứa AI không giới hạn ở giá 99.000đ hoặc…
+  ⏹ Luật 3: NẾU O1 > 29.000đ/người/tháng.
+      THÌ Dừng tăng ngân sách mua người trả tiền trong bảy ngày; Kỹ sư AI xếp b…
+      KHÔNG THÌ Không giảm giá gói hoặc tăng quota miễn phí để kéo số người trả…
+    Luật 4: NẾU G1 > 1/18 ≈ 5,555556%/tháng.
+      THÌ Gọi mười khách mất thuê bao trong bảy ngày, chia nguyên nhân lỗi than…
+      KHÔNG THÌ Không giảm giá đại trà, giấu nút hủy hoặc tính người đã mất quy…
+  ⏹ Luật 5: NẾU G2 > 6 tháng hoặc lãi đóng góp trực tiếp mỗi người trả tiền…
+      THÌ Dừng mở rộng kênh quảng cáo trả phí; Finance tính mức CAC tối đa = 6 …
+      KHÔNG THÌ Không lấy LTV trên doanh thu, tăng giả định thời gian giữ khách…
+
+TRẠM 5 · Dashboard
+  ĐÈN BẬT TRƯỚC: L1 · giữ chân tuần 1 bằng việc thật · hiện chưa đủ event; proxy W1 mới nhất 49% · XÁM
+  LUẬT CHẠY ĐẦU TIÊN: Luật 2 là ứng viên cần xác minh trước do kế hoạch 85.000đ >29.000đ; hiện chưa luật nào đủ bằng chứn…
+  KILL CRITERIA: Đến 14/03/2027, nếu G2 >6 tháng ở kỳ 30 ngày đã đóng với ít nhất 100 người trả tiền, dừng đầu tư mu…
+  Màu: XÁM 6 · XANH 1
+
+Kiểm hình thức trước khi nộp: py scripts/kiem_nop_bai.py
+
+
+LENH: py scripts/kiem_nop_bai.py
+EXIT: 0
+Kiểm bài Lab 27 · chỉ kiểm hình thức
+
+README · thông tin người nộp, 3 dòng trả lời sếp
+  ✓ README mục 1 đủ 4 dòng · bài A
+  ✓ README mục 2 có đủ 3 dòng trả lời sếp
+
+Trạm 1 · ngay-27/1-model.md
+  ✓ Câu chốt loại: B2C
+  ✓ Bảng bộ chỉ số: 16 chỉ số · chưa đo được 12 · đo được 3 · chưa biết 1
+
+Trạm 2 · ngay-27/2-metrics.csv
+  ✓ 7 chỉ số · báo sớm 2 · vận hành 3 · kết quả 2 · chi phí AI: O1, O2
+
+Trạm 3 · ngay-27/3-thresholds.md
+  ✓ 7 ngưỡng đủ ba mức, nguồn, lý do · NGÀNH 1 · TỰ TÍNH 4 · TỰ ĐO 2
+
+Trạm 4 · ngay-27/4-rules.md
+  ✓ 5 luật đủ vế · 4 luật ⏹ · có guardrail
+
+Trạm 5 · ngay-27/5-dashboard.md
+  ✓ Đã tô màu: XANH 1 · XÁM 6
+  ✓ Đèn bật trước: L1 · XÁM
+  ✓ 5 luật chép gọn, 4 luật ⏹
+  ✓ 3 cổng 30/60/90 đủ chỉ số, ngưỡng, bằng chứng, quyết định nếu trượt
+  ✓ Mục 'Chưa đo được' có 7 dòng
+
+Thứ tự commit · ngưỡng commit TRƯỚC, dashboard tô màu SAU
+  ✓ Ngưỡng commit 9059ee6, dashboard tô màu ở commit sau (c604dbf)
+
+AI log · ngay-27/AI_SUPPORT_LOG.md
+  ✓ AI log có 22 dòng đủ 3 cột
+
+Sẵn sàng nộp (0 cảnh báo ! cần đọc lại). Commit, push, rồi nộp link repo trên LMS.
+
+
+DOI CHIEU BO SUNG: PASS
+- CSV UTF-8: dung 11 cot, 7 chi so, ty le tang 2/3/2, khong placeholder.
+- So hoc: margin, tran AI, churn, payback, stress test dung phan so.
+- Lich D7/D14/D35 cua hai cohort tuan: 04/01, 11/01, 01/02/2027.
+- Cac muc Xanh/Vang/Do khong doi so voi commit 9059ee6; chi dinh chinh lich thu so.
+- Lien ket noi bo hop le; 7 mau CSV chi co header, khong du lieu nguoi that.
+- GitHub API khong dang nhap: private=false; default_branch=main.
+- PDF duoc tai xuat va render: dung 1 trang A3 ngang.
+- git diff --check: PASS.
+
+GIOI HAN: chua co deck, ma lop chi tiet, kiem tay cua nguoi hoc hay nop LMS.
+Push main duoc nguoi dung cho phep ro; hash remote xac nhan sau push trong phan hoi.
