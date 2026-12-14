@@ -1,31 +1,36 @@
 # Trạm 1 · Chốt mô hình và lấy bộ chỉ số
 
-Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực tế hôm nay**, không theo kế hoạch năm sau. Giữ nguyên chữ trước dấu `:` để script đọc được.
-
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Cá nhân tự thanh toán gói Keeply 99.000đ/tháng; nguồn: Khối 1 bài A.
+- Ai dùng: Chính cá nhân đó dùng AI để ghi và xuất biên bản họp; người miễn phí có ba cuộc họp mỗi tháng.
+- Chạm người dùng cuối: Không có trung gian; Keeply tiếp cận trực tiếp qua app, sự kiện tạo biên bản và thanh toán.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2C
+- Câu chốt: Keeply là B2C vì cá nhân tự trả tiền, trực tiếp dùng biên bản họp và tương tác với Keeply qua app, không qua doanh nghiệp mua ghế hay đối tác phân phối.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
+Đóng vai đội vận hành, không khẳng định có hệ thống thật. Deck Day 27 chưa được cung cấp: bảng dưới là bộ B2C dựng cho bài A, chưa thể xác nhận trùng đủ từng dòng trong slide lớp. Số Khối 1 là số đề, không phải TỰ ĐO.
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| L1 · Giữ chân tuần 1 bằng việc thật | Chưa đo được, làm được trong 2 tuần | Cần cohort signup và sự kiện xuất biên bản; kiểm tra Khối 2 sau commit ngưỡng, nếu thiếu thì thu hai cohort đủ 14 ngày. |
+| L2 · Kích hoạt trong bảy ngày đầu | Chưa đo được, làm được trong 2 tuần | Gắn signup, meeting_processed, summary_exported; loại demo, nhân viên và bot. |
+| O1 · Chi phí AI/người trả tiền | Đo được hôm nay | Khối 1: 28.000đ/tháng; số tháng đầu cần log phân bổ và thuê bao. |
+| O2 · Chi phí AI nhóm 10% dùng nặng | Đo được hôm nay | Khối 1: 85.000đ/người/tháng; cần tổng phút và chi phí theo user. |
+| O3 · Chuyển miễn phí sang trả tiền D35 | Chưa đo được, làm được trong 2 tuần | Gắn sự kiện trong hai tuần; kết quả hai cohort đủ 35 ngày chỉ có từ 01/02/2027, chưa đo hoàn chỉnh trong hai tuần. |
+| G1 · Churn thuê bao tháng | Chưa đo được, làm được trong 2 tuần | Cần ledger của cửa sổ 30 ngày đã đóng; tách mất thanh toán và hủy tự nguyện. |
+| G2 · Hoàn vốn CAC trực tiếp | Đo được hôm nay | Khối 1: 420.000/(99.000−28.000) ≈ 5,9155 tháng; mô hình tĩnh chưa gồm phí khác và trợ cấp miễn phí. |
+| LTV/CAC theo lãi đóng góp | Chưa biết cách đo | Chưa có nhiều kỳ gia hạn; margin/churn chỉ là mô hình churn cố định, không phải LTV quan sát. |
+| CAC đầy đủ theo kênh | Chưa đo được, làm được trong 2 tuần | Cần chi tiêu quảng cáo, nguồn chuyển đổi, chi phí phục vụ người miễn phí; không lấy signup làm người mua. |
+| Lãi đóng góp sau mọi chi phí biến đổi | Chưa đo được, làm được trong 2 tuần | Cần phí thanh toán, lưu trữ, hỗ trợ và phân bổ miễn phí; không gọi doanh thu trừ AI là lợi nhuận ròng. |
+| Nhịp dùng tự nhiên | Chưa đo được, làm được trong 2 tuần | Giả thuyết tuần do lịch họp; kiểm tra khoảng cách giữa hai lần xuất biên bản và phỏng vấn người dùng. |
+
+## Phạm vi và chuỗi dự báo
+
+Một việc thật là cuộc họp không phải demo đã xử lý thành công và được chủ tài khoản xuất biên bản; mỗi user tính một lần trong mỗi tử số. Nhịp tuần là giả thuyết; phân tích riêng người chỉ họp theo tháng.
+
+L2 → L1 (trễ 1–2 tuần) → G1 (trễ 3–4 tuần). O1/O2 → G2 (trễ 1–4 tuần trước chốt sổ). O3 → G2 (trễ 4–8 tuần, qua CAC người mua). Đây là giả thuyết dự báo cần kiểm lại sau hai chu kỳ.
